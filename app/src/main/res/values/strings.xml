@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Ameaças Ambientais</string>
+    <string name="ameacas_cadastradas">Ameaças Cadastradas</string>
+    <string name="nova_ameaca">NOVA AMEAÇA</string>
+    <string name="endereco">Endereço</string>
+    <string name="data">Data</string>
+    <string name="descricao">Descrição</string>
+    <string name="adicionar">ADICIONAR</string>
+    <string name="atualizar">ATUALIZAR</string>
+</resources>
